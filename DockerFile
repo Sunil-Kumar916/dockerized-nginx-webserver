@@ -1,2 +1,5 @@
+CONTAINER ID   IMAGE                                COMMAND                  CREATED        STATUS        PORTS                      NAMES
+ab64f23e8ddb   nginxinc/nginx-unprivileged:alpine   "/docker-entrypoint.…"   15 hours ago   Up 15 hours   127.0.0.1:8080->8080/tcp   academy-web
+
 FROM nginx:alpine
 COPY . /usr/share/nginx/academy-web
