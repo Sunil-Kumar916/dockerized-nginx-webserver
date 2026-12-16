@@ -26,3 +26,4 @@ Migrated website from host NGINX to Docker on ****-WEB01
   266  docker ps
   270  docker compose -f /opt/docker/academy/compose.yaml logs --tail=15
   272  docker compose -f /opt/docker/academy/compose.yaml logs --tail=10
+
